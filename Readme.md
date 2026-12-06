@@ -1,212 +1,198 @@
-# 🛒 Online Retail E-Commerce Sales Analysis
+# Online Retail E-commerce Sales Analysis
 
-## 📌 Project Overview
+An end-to-end data analytics project using **Python, SQL, and Power BI** to analyze online retail sales, customer purchasing behavior, product performance, and country-wise revenue.
 
-This project focuses on analyzing an online retail e-commerce dataset to uncover sales trends, top-performing products, customer behavior, and revenue drivers.
+## Project Overview
 
-The analysis was carried out using Python, SQL, and Power BI, following a real-world data analyst workflow.
+This project analyzes an online retail transaction dataset to understand business performance and identify opportunities to improve sales, customer retention, and product strategy.
 
-The dataset contains transactional data from a UK-based online retailer, including invoice details, product information, customer IDs, quantities, prices, and countries.
+The analysis follows a complete data analytics workflow, starting with data cleaning and exploratory data analysis in Python, followed by business analysis using SQL and an interactive Power BI dashboard.
 
----
+## Business Problem
 
-## 🎯 Objectives
+An online retail business needs to understand its sales performance and customer behavior to make better business decisions.
 
-- Clean and preprocess raw transactional data
+This project focuses on answering questions such as:
 
-- Perform exploratory data analysis (EDA) to understand sales patterns
+- How is revenue changing over time?
+- Which countries contribute the most to revenue?
+- Who are the highest-value customers?
+- Which products generate the most revenue and sales volume?
+- How frequently do customers make repeat purchases?
+- Which customer segments should the business focus on for retention?
 
-- Identify top revenue-generating products and countries
+## Dataset
 
-- Analyze Average Order Value (AOV) at the product level
+- **Dataset:** UCI Online Retail Dataset
+- **Original records:** 541,909
+- **Cleaned records:** 392,567
+- **Time period:** December 2010 – December 2011
+- **Currency:** GBP (£)
 
-- Use SQL for structured business analysis
+The dataset contains transactional information, including invoice numbers, product details, quantities, unit prices, invoice dates, customer IDs, and countries.
 
-- Create clear visualizations and business insights
+## Tools & Technologies
 
----
+| Tool | Purpose |
+|---|---|
+| Python | Data cleaning and exploratory data analysis |
+| Pandas & NumPy | Data manipulation and preprocessing |
+| Matplotlib & Seaborn | Data visualization |
+| MySQL | Business analysis using SQL queries |
+| Power BI | Interactive dashboard development |
+| Excel | Data review and validation |
+| Git & GitHub | Project version control and documentation |
 
-## 🧰 Tools & Technologies
+## Project Workflow
 
-- **Python** (Pandas, NumPy)
+### 1. Data Cleaning & Preparation – Python
 
-- **Data Visualization** (Matplotlib, Seaborn)
+- Inspected dataset structure, data types, and missing values.
+- Handled missing Customer IDs and product descriptions.
+- Removed invalid transactions with non-positive quantities or unit prices.
+- Identified and handled outliers.
+- Created calculated columns such as `TotalPrice`, `Year`, and `Month`.
+- Prepared the cleaned dataset for SQL analysis.
 
-- **SQL** (MySQL)
+### 2. Exploratory Data Analysis – Python
 
-- **Excel** (summary and validation)
+Performed EDA to understand:
 
-- **Kaggle Notebook**
+- Overall sales and revenue distribution.
+- Monthly and yearly sales trends.
+- Top-performing products.
+- Country-wise sales performance.
+- Customer purchasing patterns.
+- Quantity and unit price distributions.
 
-- **MySQL Workbench**
+Used Matplotlib and Seaborn to visualize patterns and communicate findings.
 
-- **Power BI**
+### 3. Business Analysis – MySQL
 
----
+Developed SQL queries to answer business questions across four major areas.
 
-## 📂 Project Structure
+**Sales Performance Analysis**
+- Overall business KPIs.
+- Monthly revenue and month-over-month growth.
+- Year-over-year revenue growth.
+- Running total revenue.
 
-```
-Online-Retail-Ecommerce-Analysis/
+**Customer Analytics**
+- Customer Lifetime Value (historical revenue).
+- RFM customer segmentation.
+- Customer revenue contribution.
+- Repeat versus one-time customers.
+- Customer purchase frequency and spending segments.
+
+**Product Analytics**
+- Top-selling products.
+- Product revenue contribution.
+- Product performance by country.
+- Declining product sales.
+- Product pair analysis.
+
+**Country & Advanced Analytics**
+- Country-wise revenue and sales contribution.
+- Average Order Value by country.
+- Customer cohort analysis.
+- Customer retention patterns.
+
+### 4. Power BI Dashboard
+
+Created an interactive Sales Performance Dashboard to present key business metrics and findings.
+
+**Dashboard Features**
+- Total Revenue
+- Total Orders
+- Average Order Value (AOV)
+- Total Customers
+- Revenue by Country
+- Monthly Revenue Trend
+- Top 10 High-Value Customers
+- Monthly Order Volume
+- Year, Month, and Country slicers
+
+The dashboard provides an overview of business performance and allows users to explore sales trends across different time periods and countries.
+
+## Key Business Insights
+
+### Overall Business Performance
+
+| KPI | Result |
+|---|---:|
+| Total Revenue | £8,435,776.56 |
+| Total Orders | 18,485 |
+| Total Customers | 4,331 |
+| Unique Products (StockCodes) | 3,663 |
+| Units Sold | 4,827,368 |
+| Average Order Value | £456.36 |
+
+### Sales Performance
+- November 2011 recorded the highest monthly revenue at approximately **£1.14 million**.
+- May 2011 recorded month-over-month revenue growth of approximately **50.60%**.
+- September 2011 recorded month-over-month revenue growth of approximately **46.42%**.
+
+### Customer Analytics
+- Repeat customers represented approximately **65.53%** of identified customers.
+- One-time customers represented approximately **34.47%**.
+- The highest-value customer generated approximately **£270,283** in historical revenue across 71 orders.
+- The Very High Spender segment contained 98 customers and generated approximately **£3.21 million** in revenue.
+
+### Product Analytics
+- Regency Cakestand 3 Tier was the highest-revenue product, generating approximately **£142,264.75**.
+- The top 20 products contributed approximately **12.11%** of total revenue.
+- Product demand varied across countries, indicating different purchasing preferences.
+
+### Country Analytics
+- The United Kingdom generated approximately **£6.88 million**, contributing **81.54%** of total revenue.
+- The Netherlands and EIRE were the next-largest revenue contributors.
+- Country-level Average Order Value varied significantly, so order volume should also be considered when comparing markets.
+
+## Business Recommendations
+
+Based on the analysis:
+
+1. **Customer Retention:** Develop targeted retention campaigns for At Risk and Lost customer segments.
+2. **Repeat Purchases:** Encourage one-time customers to make repeat purchases through personalized offers.
+3. **High-Value Customers:** Focus on retaining high-value customers through loyalty programs and exclusive promotions.
+4. **Product Strategy:** Use product demand patterns to improve inventory planning and identify cross-selling opportunities.
+5. **Market Expansion:** Investigate international markets to identify opportunities beyond the UK.
+6. **Sales Monitoring:** Monitor monthly revenue trends to identify seasonal patterns and unusual changes.
+
+## Project Outcome
+
+This project helped me practice an end-to-end data analytics workflow, including data cleaning, exploratory analysis, SQL-based business problem solving, customer segmentation, and interactive dashboard development.
+
+It demonstrates my ability to transform raw transactional data into meaningful business insights using Python, MySQL, and Power BI.
+
+## Repository Structure
+
+```text
+online-retail-ecommerce-sales-analysis/
 │
-├── data/
-│   ├── raw_data.csv
-│   └── cleaned_data.csv
+├── Python/
+│   └── online_retail_EDA
 │
-├── online_retail_analysis.ipynb
+├── SQL/
+|    ├── Analysis.sql
+│    └── Insights.md
 │
-├── sql_analysis.sql
-├── sql_results/
-│       └── SQL output screenshots
+├── PowerBI/
+│   └── Dashboard.pbix
 │
-├── Dashboard.pbix
-├── Dashboard_preview.png
+├── images/
+│    └── Dashboard.png
 │
 └── README.md
 ```
 
----
+## Author
 
-## 🔄 Project Workflow
-1️⃣ **Data Loading & Understanding**
+**Nilofar Nadaf**
 
-- Loaded dataset from Kaggle
-
-- Examined data structure, data types, and missing values
-
-- Identified negative quantities, invalid prices, and missing customer IDs
-
-2️⃣ **Data Cleaning**
-
-The following steps were performed:
-
-- Removed rows with missing CustomerID and Description
-
-- Filtered out transactions with zero or negative Quantity and UnitPrice
-
-- Removed extreme outliers to retain realistic sales data
-
-- Converted InvoiceDate to datetime format
-
-- Created new features:
-
-    - TotalPrice = Quantity × UnitPrice
-
-    - Year and Month for time-based analysis
-
-After cleaning, the dataset contained approximately 392,000 valid transactions.
-
-3️⃣ **Exploratory Data Analysis (EDA)**
-
-EDA was conducted to analyze:
-
-- Overall revenue performance
-
-- Product-level sales contribution
-
-- Country-wise revenue distribution
-
-- Monthly and seasonal sales trends
-
-- Order value patterns
-
-4️⃣ **Data Visualization**
-
-Visualizations were created using Matplotlib and Seaborn to support insights:
-
-- Monthly revenue trends (year-wise comparison)
-
-- Top 10 products by total revenue
-
-- Revenue contribution by country
-
-- Products with the highest Average Order Value (AOV)
-
-- Each visualization includes clear titles, labels, and business-focused insights.
-
-5️⃣ **SQL Analysis**
-
-The cleaned dataset was loaded into MySQL for SQL-based analysis.
-
-Key SQL queries included:
-
-- Top products by revenue
-
-- Country-wise revenue analysis
-
-- Monthly sales trends
-
-- Customer-level revenue contribution
-
-SQL outputs are available as screenshots in the sql_results folder.
+- GitHub: [github.com/nilofarnadaf](https://github.com/nilofarnadaf)
+- LinkedIn: [linkedin.com/in/nilofar-nadaf-268979204](https://linkedin.com/in/nilofar-nadaf-268979204)
 
 ---
-## 📊 Power BI Dashboard
 
-This project includes an interactive Power BI dashboard built using the cleaned Online Retail dataset.
-
-**Dashboard Insights:**
-- Total Revenue
-
-- Total Orders
-
-- Average Order Value (AOV)
-
-- Revenue by Country
-
-- Monthly Sales Trend
-
-- Top Customers by Revenue
-
-**File included:**
-
-Dashboard.pbix → Open in Power BI Desktop to view the interactive report.
-
----
-## 📊 Key Insights
-
-- The United Kingdom accounts for the majority of total revenue (over 80%)
-
-- Sales show strong seasonality, peaking during October and November
-
-- A small number of products generate a large portion of total sales
-
-- Products with high Average Order Value (AOV) do not always correspond to high sales volume, highlighting different revenue drivers.
-
-- Data cleaning significantly improves accuracy and reliability of insights
-
----
-## 📈 Business Value
-
-- Helps identify high-performing products and key markets
-
-- Supports inventory and demand planning using seasonal trends
-
-- Enables data-driven decision-making for sales and marketing teams
-
----
-## 🏁 Conclusion
-
-This project helped me strengthen my skills in SQL, data analysis, and dashboard building, and improved my ability to convert raw data into actionable insights.
-
-It reflects real-world responsibilities of a data analyst and showcases practical analytical skills using real business data.
-
---- 
-
-## 🚀 Skills Demonstrated
-
-- Data Cleaning & Feature Engineering
-
-- Exploratory Data Analysis (EDA)
-
-- SQL for business analysis
-
-- Data Visualization & storytelling
-
-- Working with large real-world datasets
-
----
-
-## 📎 Dataset Source
-
-Kaggle – Online Retail E-Commerce Dataset
+**Skills Demonstrated:** Data Cleaning | Exploratory Data Analysis | Python | Pandas | SQL | MySQL | Customer Segmentation | Business Analytics | Power BI | Data Visualization
